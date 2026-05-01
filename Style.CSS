@@ -1,0 +1,76 @@
+    body {
+      font-family: Arial, sans-serif;
+      background: grey;
+      padding: 20px;
+    }
+
+    .wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* 1. Heading - content-box example */
+    h1 {
+      box-sizing: content-box;
+      background:whitesmoke;
+      color: #000;
+      width: 300px;
+      padding: 20px;
+      border: 10px red solid;
+      margin: 30px auto;
+      outline: 3px dashed #333; 
+    }
+
+    /* 2. Paragraph - border-box */
+    p {
+      background: #ffd6a5;
+      width: 400px;
+      padding: 15px;
+      border: 8px solid #fd9d6b;
+      margin: 25px 0 25px 50px;
+      outline: 3px dotted #333;
+    }
+
+    /* 3. Div */
+    div.info-box {
+      background: #fdffb6;
+      width: 350px;
+      padding: 25px 10px;
+      border: 5px solid #ffe156;
+      margin: 40px auto 20px 0;
+      outline: 3px solid #333;
+    }
+
+    /* 4. Image */
+    img {
+      display: block;
+      background: blue;
+      width: 200px;
+      height: 150px;
+      padding: 10px;
+      border: 12px solid black;
+      margin: 35px 0 35px 100px;
+      outline: 3px double #333;
+      object-fit: cover;
+    }
+
+    /* 5. Button */
+    button {
+      background: #a0c4ff;
+      font-size: 16px;
+      padding: 12px 30px;
+      border: 6px solid #5390d9;
+      margin: 20px 0 20px 200px;
+      outline: 3px ridge #333;
+      cursor: pointer;
+    }
+
+    /* 6. Section */
+    section {
+      background: #bdb2ff;
+      width: 500px;
+      padding: 30px;
+      border: 15px solid #7b5bf5;
+      margin: 50px auto;
+      outline: 4px groove #333;
+    }
